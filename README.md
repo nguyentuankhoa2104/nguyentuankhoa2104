@@ -1,5 +1,8 @@
 # Hi, I'm Nguyen Tuan Khoa 👋
 
+![Profile Views](https://komarev.com/ghpvc/?username=nguyentuankhoa2104&style=flat-square)
+![GitHub followers](https://img.shields.io/github/followers/nguyentuankhoa2104?style=social)
+
 🎓 Computer Engineering Student  
 💻 Interested in Embedded Systems, IoT, FPGA and Mobile Development  
 📍 Ho Chi Minh City, Vietnam  
@@ -8,15 +11,26 @@
 
 ## About Me
 
-I am a Computer Engineering student with an interest in embedded systems, IoT, FPGA and software development.  
+I am a Computer Engineering student interested in embedded systems, IoT, FPGA and software development.  
 I enjoy building small projects that combine hardware and software to solve practical problems.
+
+---
+
+## Tech Stack
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-FPGA-blue?style=for-the-badge)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ---
 
 ## Skills
 
 - Programming: C/C++, Python, Verilog, JavaScript
-- Embedded & Hardware: FPGA, Nios II, Sensors, IoT
+- Hardware: FPGA, Nios II, Sensors, IoT
 - Tools: Quartus, Cisco Packet Tracer, React Native/Expo
 - Soft Skills: Teamwork, Self-learning, Problem Solving
 
@@ -25,24 +39,19 @@ I enjoy building small projects that combine hardware and software to solve prac
 ## Projects
 
 ### Anti-theft Circuit using Infrared Sensor
-- Designed a motion detection circuit using an infrared sensor.
-- Triggered alert output when movement was detected.
+Motion detection and alarm system.
 
 ### AI-based Automatic Irrigation System
-- Built an automatic irrigation system based on environmental conditions.
-- Applied AI idea for weather-based decision support.
+Automatic watering based on environmental conditions.
 
 ### FPGA Nios II Digital Clock
-- Designed a digital clock system using FPGA and external modules.
-- Implemented display and control functions.
+Digital clock system using FPGA and external modules.
 
 ### Coffee Shop Mobile App
-- Built a basic mobile app for product display and order management.
-- Developed using React Native and Expo.
+Product display and order management app.
 
 ---
 
 ## Contact
 
-- Email: nguyentuankhoa.2104@gmail.com
-- Facebook: facebook.com/khoa.nguyentuan.7186
+📧 Email: nguyentuankhoa.2104@gmail.com
