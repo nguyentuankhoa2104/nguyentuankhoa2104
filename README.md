@@ -1,4 +1,4 @@
-# Hi, I'm Nguyen Tuan Khoa 👋
+# Hi, I'm Nguyen Khoa 👋
 
 ![Profile Views](https://komarev.com/ghpvc/?username=nguyentuankhoa2104&style=flat-square)
 ![GitHub followers](https://img.shields.io/github/followers/nguyentuankhoa2104?style=social)
